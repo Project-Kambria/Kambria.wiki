@@ -2,7 +2,7 @@
 *Alexander Viðar - Daníel Þór - Tristan Andersen*
 
 ## Lýsing
-Tilgangurinn með þessu appi er að veita notendum uppskriftir miðað við því sem að notandinn á til í eldhúsinu.
+Tilgangurinn með þessu appi er að veita notendum uppskriftir miðað við því sem að notandinn á til í eldhúsinu.  
 Þetta gæti komið í veg fyrir matarsóun og gerir það auðveldara fyrir notendum að ákveða hvað er í matinn.
 
 ### Notkun (flows)
