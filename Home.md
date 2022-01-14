@@ -8,3 +8,5 @@ Tilgangurinn með þessu appi er að veita notendum uppskriftir miðað við þv
 ### Notkun (flows)
 [User Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---User)  
 [Admin Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---Admin)  
+
+### Tilkomandi útlit (wireframe)
