@@ -6,5 +6,5 @@ Tilgangurinn með þessu appi er að veita notendum uppskriftir miðað við þv
 Þetta gæti komið í veg fyrir matarsóun og gerir það auðveldara fyrir notendum að ákveða hvað er í matinn.
 
 ### Flowcharts
-[User Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---User)
-[Admin Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---Admin)
+[User Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---User)  
+[Admin Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---Admin)  
