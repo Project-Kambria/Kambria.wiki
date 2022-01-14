@@ -10,3 +10,4 @@ Tilgangurinn með þessu appi er að veita notendum uppskriftir miðað við þv
 [Admin Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---Admin)  
 
 ### Tilkomandi útlit (wireframe)
+[Wireframes / Skissur](https://github.com/Project-Kambria/Kambria/wiki/Wireframe)
