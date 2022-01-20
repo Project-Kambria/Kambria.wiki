@@ -13,7 +13,7 @@ Appið gefur líka yfirsýn á hráefnum sem að notandinn hefur.
 
 
 ### Notendasögur (User Stories)
-[User Stories](https://github.com/Project-Kambria/Kambria/wiki/User---Stories)
+[User Stories](https://github.com/Project-Kambria/Kambria/wiki/User-Stories)
 
 ### Notkun (flows)
 [User Flow](https://github.com/Project-Kambria/Kambria/wiki/Flow---User)  
